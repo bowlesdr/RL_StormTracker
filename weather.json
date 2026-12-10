@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-09T16:14:18.732907+00:00",
+  "generated_at": "2026-12-10T06:38:42.765555+00:00",
   "location": "Westport",
   "station": "Kingston Airport",
   "current": {
-    "temperature": 5.5,
-    "condition": "Partly Cloudy",
-    "high_temp": 6,
-    "low_temp": -3,
-    "humidity": 59,
-    "wind_speed": 17,
-    "wind_dir": "WNW",
-    "text_summary": "Today. A mix of sun and cloud. Wind southwest 20 km/h. High 6. UV index 1 or low."
+    "temperature": 3.2,
+    "condition": null,
+    "high_temp": 5,
+    "low_temp": -4,
+    "humidity": 97,
+    "wind_speed": 15,
+    "wind_dir": "SSW",
+    "text_summary": "Tonight. Clear. Wind up to 15 km/h. Low minus 4. Wind chill minus 6 overnight."
   },
   "current_details": {
     "temperature": {
       "label": "Temperature",
       "unit": "C",
-      "value": 5.5
+      "value": 3.2
     },
     "dewpoint": {
       "label": "Dew Point",
       "unit": "C",
-      "value": -1.9
+      "value": 2.8
     },
     "wind_chill": {
       "label": "Wind Chill",
@@ -36,32 +36,32 @@
     "pressure": {
       "label": "Pressure",
       "unit": "kPa",
-      "value": 101.9
+      "value": 101.8
     },
     "tendency": {
       "label": "Tendency",
       "unit": "kPa",
-      "value": "rising"
+      "value": "falling"
     },
     "humidity": {
       "label": "Humidity",
       "unit": "%",
-      "value": 59
+      "value": 97
     },
     "visibility": {
       "label": "Visibility",
-      "unit": "km",
-      "value": 24.1
+      "unit": null,
+      "value": null
     },
     "condition": {
       "label": "Condition",
       "unit": null,
-      "value": "Partly Cloudy"
+      "value": null
     },
     "wind_speed": {
       "label": "Wind Speed",
       "unit": "km/h",
-      "value": 17
+      "value": 15
     },
     "wind_gust": {
       "label": "Wind Gust",
@@ -71,22 +71,22 @@
     "wind_dir": {
       "label": "Wind Direction",
       "unit": null,
-      "value": "WNW"
+      "value": "SSW"
     },
     "wind_bearing": {
       "label": "Wind Bearing",
       "unit": "degrees",
-      "value": 303
+      "value": 200
     },
     "high_temp": {
       "label": "High Temperature",
       "unit": "C",
-      "value": 6
+      "value": 5
     },
     "low_temp": {
       "label": "Low Temperature",
       "unit": "C",
-      "value": -3
+      "value": -4
     },
     "uv_index": {
       "label": "UV Index",
@@ -101,7 +101,7 @@
     "icon_code": {
       "label": "Icon Code",
       "unit": null,
-      "value": "02"
+      "value": null
     },
     "normal_high": {
       "label": "Normal High Temperature",
@@ -116,44 +116,36 @@
     "sunrise": {
       "label": "Sunrise",
       "unit": null,
-      "value": "2026-12-09T12:31:00+00:00"
+      "value": "2026-12-10T12:32:00+00:00"
     },
     "sunset": {
       "label": "Sunset",
       "unit": null,
-      "value": "2026-12-09T21:25:00+00:00"
+      "value": "2026-12-10T21:25:00+00:00"
     },
     "observationTime": {
       "label": "Observation Time",
       "unit": null,
-      "value": "2026-12-09T16:00:00+00:00"
+      "value": "2026-12-10T06:00:00+00:00"
     },
     "text_summary": {
       "label": "Forecast",
       "unit": null,
-      "value": "Today. A mix of sun and cloud. Wind southwest 20 km/h. High 6. UV index 1 or low."
+      "value": "Tonight. Clear. Wind up to 15 km/h. Low minus 4. Wind chill minus 6 overnight."
     }
   },
   "daily": [
     {
-      "period": "Wednesday",
-      "text_summary": "A mix of sun and cloud. Wind southwest 20 km/h. High 6. UV index 1 or low.",
-      "temperature": 6,
-      "temperature_class": "high",
-      "precip_probability": 0,
-      "precip_mm": 0
-    },
-    {
       "period": "Wednesday night",
-      "text_summary": "A few clouds. Wind up to 15 km/h. Low minus 3. Wind chill minus 5 overnight.",
-      "temperature": -3,
+      "text_summary": "Clear. Wind up to 15 km/h. Low minus 4. Wind chill minus 6 overnight.",
+      "temperature": -4,
       "temperature_class": "low",
       "precip_probability": 0,
       "precip_mm": 0
     },
     {
       "period": "Thursday",
-      "text_summary": "A mix of sun and cloud. Wind up to 15 km/h. High plus 5. Wind chill minus 5 in the morning. UV index 1 or low.",
+      "text_summary": "A mix of sun and cloud. Wind south 20 km/h becoming light early in the afternoon. High plus 5. Wind chill minus 6 in the morning. UV index 1 or low.",
       "temperature": 5,
       "temperature_class": "high",
       "precip_probability": 0,
@@ -161,10 +153,10 @@
     },
     {
       "period": "Thursday night",
-      "text_summary": "Cloudy with 30 percent chance of flurries or rain showers. Low minus 1.",
-      "temperature": -1,
+      "text_summary": "Partly cloudy. Becoming cloudy late in the evening. Wind up to 15 km/h. Low minus 2. Wind chill minus 4 overnight.",
+      "temperature": -2,
       "temperature_class": "low",
-      "precip_probability": 30,
+      "precip_probability": 0,
       "precip_mm": 0
     },
     {
@@ -205,7 +197,7 @@
       "temperature": 9,
       "temperature_class": "high",
       "precip_probability": 30,
-      "precip_mm": null
+      "precip_mm": 0
     },
     {
       "period": "Sunday night",
@@ -214,183 +206,21 @@
       "temperature_class": "low",
       "precip_probability": 40,
       "precip_mm": null
+    },
+    {
+      "period": "Monday",
+      "text_summary": "Cloudy with 60 percent chance of rain. High plus 5.",
+      "temperature": 5,
+      "temperature_class": "high",
+      "precip_probability": 60,
+      "precip_mm": null
     }
   ],
   "hourly": [
     {
-      "period": "2026-12-09T17:00:00+00:00",
-      "condition": "A mix of sun and cloud",
-      "icon_code": "02",
-      "temperature": 5,
-      "feels_like": 1,
-      "wind_speed": 20,
-      "precip_probability": 10,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-09T18:00:00+00:00",
-      "condition": "A mix of sun and cloud",
-      "icon_code": "02",
-      "temperature": 6,
-      "feels_like": 2,
-      "wind_speed": 20,
-      "precip_probability": 10,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-09T19:00:00+00:00",
-      "condition": "A mix of sun and cloud",
-      "icon_code": "02",
-      "temperature": 5,
-      "feels_like": 1,
-      "wind_speed": 20,
-      "precip_probability": 10,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-09T20:00:00+00:00",
-      "condition": "A mix of sun and cloud",
-      "icon_code": "02",
-      "temperature": 5,
-      "feels_like": 1,
-      "wind_speed": 20,
-      "precip_probability": 10,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-09T21:00:00+00:00",
-      "condition": "Partly cloudy",
-      "icon_code": "32",
-      "temperature": 4,
-      "feels_like": 0,
-      "wind_speed": 20,
-      "precip_probability": 10,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-09T22:00:00+00:00",
-      "condition": "Partly cloudy",
-      "icon_code": "32",
-      "temperature": 4,
-      "feels_like": 0,
-      "wind_speed": 20,
-      "precip_probability": 10,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-09T23:00:00+00:00",
-      "condition": "Partly cloudy",
-      "icon_code": "32",
-      "temperature": 3,
-      "feels_like": 0,
-      "wind_speed": 10,
-      "precip_probability": 0,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-10T00:00:00+00:00",
-      "condition": "Clear",
-      "icon_code": "30",
-      "temperature": 3,
-      "feels_like": 0,
-      "wind_speed": 10,
-      "precip_probability": 0,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-10T01:00:00+00:00",
-      "condition": "Clear",
-      "icon_code": "30",
-      "temperature": 2,
-      "feels_like": -1,
-      "wind_speed": 10,
-      "precip_probability": 0,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-10T02:00:00+00:00",
-      "condition": "Clear",
-      "icon_code": "30",
-      "temperature": 1,
-      "feels_like": -2,
-      "wind_speed": 10,
-      "precip_probability": 0,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-10T03:00:00+00:00",
-      "condition": "A few clouds",
-      "icon_code": "31",
-      "temperature": 0,
-      "feels_like": -2,
-      "wind_speed": 5,
-      "precip_probability": 0,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-10T04:00:00+00:00",
-      "condition": "A few clouds",
-      "icon_code": "31",
-      "temperature": 0,
-      "feels_like": -2,
-      "wind_speed": 5,
-      "precip_probability": 0,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-10T05:00:00+00:00",
-      "condition": "A few clouds",
-      "icon_code": "31",
-      "temperature": -1,
-      "feels_like": -3,
-      "wind_speed": 5,
-      "precip_probability": 0,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-10T06:00:00+00:00",
-      "condition": "Partly cloudy",
-      "icon_code": "32",
-      "temperature": -1,
-      "feels_like": -3,
-      "wind_speed": 5,
-      "precip_probability": 0,
-      "precip_mm": 0.0
-    },
-    {
       "period": "2026-12-10T07:00:00+00:00",
-      "condition": "Partly cloudy",
-      "icon_code": "32",
-      "temperature": -1,
-      "feels_like": -3,
-      "wind_speed": 5,
-      "precip_probability": 0,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-10T08:00:00+00:00",
-      "condition": "Partly cloudy",
-      "icon_code": "32",
-      "temperature": 0,
-      "feels_like": -2,
-      "wind_speed": 5,
-      "precip_probability": 0,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-10T09:00:00+00:00",
-      "condition": "Partly cloudy",
-      "icon_code": "32",
-      "temperature": 0,
-      "feels_like": -2,
-      "wind_speed": 5,
-      "precip_probability": 0,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-10T10:00:00+00:00",
-      "condition": "Partly cloudy",
-      "icon_code": "32",
+      "condition": "A few clouds",
+      "icon_code": "31",
       "temperature": -2,
       "feels_like": -4,
       "wind_speed": 5,
@@ -398,7 +228,7 @@
       "precip_mm": 0.0
     },
     {
-      "period": "2026-12-10T11:00:00+00:00",
+      "period": "2026-12-10T08:00:00+00:00",
       "condition": "A few clouds",
       "icon_code": "31",
       "temperature": -3,
@@ -408,11 +238,41 @@
       "precip_mm": 0.0
     },
     {
+      "period": "2026-12-10T09:00:00+00:00",
+      "condition": "A few clouds",
+      "icon_code": "31",
+      "temperature": -3,
+      "feels_like": -5,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-10T10:00:00+00:00",
+      "condition": "A few clouds",
+      "icon_code": "31",
+      "temperature": -3,
+      "feels_like": -5,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-10T11:00:00+00:00",
+      "condition": "A few clouds",
+      "icon_code": "31",
+      "temperature": -4,
+      "feels_like": -6,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
       "period": "2026-12-10T12:00:00+00:00",
       "condition": "A few clouds",
       "icon_code": "31",
-      "temperature": -1,
-      "feels_like": -3,
+      "temperature": -4,
+      "feels_like": -6,
       "wind_speed": 5,
       "precip_probability": 0,
       "precip_mm": 0.0
@@ -421,18 +281,18 @@
       "period": "2026-12-10T13:00:00+00:00",
       "condition": "Mainly sunny",
       "icon_code": "01",
-      "temperature": 0,
-      "feels_like": -2,
+      "temperature": -3,
+      "feels_like": -5,
       "wind_speed": 5,
       "precip_probability": 0,
       "precip_mm": 0.0
     },
     {
       "period": "2026-12-10T14:00:00+00:00",
-      "condition": "A mix of sun and cloud",
-      "icon_code": "02",
-      "temperature": 0,
-      "feels_like": -2,
+      "condition": "Mainly sunny",
+      "icon_code": "01",
+      "temperature": -1,
+      "feels_like": -3,
       "wind_speed": 5,
       "precip_probability": 0,
       "precip_mm": 0.0
@@ -441,9 +301,9 @@
       "period": "2026-12-10T15:00:00+00:00",
       "condition": "A mix of sun and cloud",
       "icon_code": "02",
-      "temperature": 1,
-      "feels_like": 0,
-      "wind_speed": 5,
+      "temperature": 0,
+      "feels_like": -5,
+      "wind_speed": 20,
       "precip_probability": 0,
       "precip_mm": 0.0
     },
@@ -452,7 +312,147 @@
       "condition": "A mix of sun and cloud",
       "icon_code": "02",
       "temperature": 2,
+      "feels_like": -3,
+      "wind_speed": 20,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-10T17:00:00+00:00",
+      "condition": "A mix of sun and cloud",
+      "icon_code": "02",
+      "temperature": 3,
+      "feels_like": -1,
+      "wind_speed": 20,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-10T18:00:00+00:00",
+      "condition": "A mix of sun and cloud",
+      "icon_code": "02",
+      "temperature": 5,
+      "feels_like": 4,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-10T19:00:00+00:00",
+      "condition": "A mix of sun and cloud",
+      "icon_code": "02",
+      "temperature": 5,
+      "feels_like": 4,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-10T20:00:00+00:00",
+      "condition": "A mix of sun and cloud",
+      "icon_code": "02",
+      "temperature": 4,
+      "feels_like": 3,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-10T21:00:00+00:00",
+      "condition": "Partly cloudy",
+      "icon_code": "32",
+      "temperature": 4,
+      "feels_like": 3,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-10T22:00:00+00:00",
+      "condition": "Partly cloudy",
+      "icon_code": "32",
+      "temperature": 3,
+      "feels_like": 2,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-10T23:00:00+00:00",
+      "condition": "Partly cloudy",
+      "icon_code": "32",
+      "temperature": 3,
+      "feels_like": 2,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-11T00:00:00+00:00",
+      "condition": "Partly cloudy",
+      "icon_code": "32",
+      "temperature": 2,
       "feels_like": 1,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-11T01:00:00+00:00",
+      "condition": "Partly cloudy",
+      "icon_code": "32",
+      "temperature": 2,
+      "feels_like": 1,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-11T02:00:00+00:00",
+      "condition": "Partly cloudy",
+      "icon_code": "32",
+      "temperature": 1,
+      "feels_like": 0,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-11T03:00:00+00:00",
+      "condition": "Cloudy",
+      "icon_code": "10",
+      "temperature": 1,
+      "feels_like": 0,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-11T04:00:00+00:00",
+      "condition": "Cloudy",
+      "icon_code": "10",
+      "temperature": 0,
+      "feels_like": -2,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-11T05:00:00+00:00",
+      "condition": "Cloudy",
+      "icon_code": "10",
+      "temperature": 0,
+      "feels_like": -2,
+      "wind_speed": 5,
+      "precip_probability": 0,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-11T06:00:00+00:00",
+      "condition": "Cloudy",
+      "icon_code": "10",
+      "temperature": -1,
+      "feels_like": -3,
       "wind_speed": 5,
       "precip_probability": 0,
       "precip_mm": 0.0
