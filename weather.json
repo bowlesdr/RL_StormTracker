@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-19T16:46:02.636381+00:00",
+  "generated_at": "2026-12-19T20:07:40.813069+00:00",
   "location": "Westport",
   "station": "Kingston Airport",
   "current": {
-    "temperature": -2.8,
+    "temperature": -2.7,
     "condition": "Mostly Cloudy",
     "high_temp": -3,
     "low_temp": -5,
-    "humidity": 69,
-    "wind_speed": 11,
-    "wind_dir": "NW",
+    "humidity": 64,
+    "wind_speed": 9,
+    "wind_dir": "W",
     "text_summary": "Today. A mix of sun and cloud. Wind up to 15 km/h. High minus 3. Wind chill near minus 8. UV index 1 or low."
   },
   "current_details": {
     "temperature": {
       "label": "Temperature",
       "unit": "C",
-      "value": -2.8
+      "value": -2.7
     },
     "dewpoint": {
       "label": "Dew Point",
       "unit": "C",
-      "value": -7.7
+      "value": -8.6
     },
     "wind_chill": {
       "label": "Wind Chill",
       "unit": null,
-      "value": -7
+      "value": -6
     },
     "humidex": {
       "label": "Humidex",
@@ -36,17 +36,17 @@
     "pressure": {
       "label": "Pressure",
       "unit": "kPa",
-      "value": 102.0
+      "value": 101.8
     },
     "tendency": {
       "label": "Tendency",
       "unit": "kPa",
-      "value": "rising"
+      "value": "falling"
     },
     "humidity": {
       "label": "Humidity",
       "unit": "%",
-      "value": 69
+      "value": 64
     },
     "visibility": {
       "label": "Visibility",
@@ -61,7 +61,7 @@
     "wind_speed": {
       "label": "Wind Speed",
       "unit": "km/h",
-      "value": 11
+      "value": 9
     },
     "wind_gust": {
       "label": "Wind Gust",
@@ -71,12 +71,12 @@
     "wind_dir": {
       "label": "Wind Direction",
       "unit": null,
-      "value": "NW"
+      "value": "W"
     },
     "wind_bearing": {
       "label": "Wind Bearing",
       "unit": "degrees",
-      "value": 326
+      "value": 259
     },
     "high_temp": {
       "label": "High Temperature",
@@ -126,7 +126,7 @@
     "observationTime": {
       "label": "Observation Time",
       "unit": null,
-      "value": "2026-12-19T16:00:00+00:00"
+      "value": "2026-12-19T20:00:00+00:00"
     },
     "text_summary": {
       "label": "Forecast",
@@ -157,7 +157,7 @@
       "temperature": 3,
       "temperature_class": "high",
       "precip_probability": 0,
-      "precip_mm": 1.9
+      "precip_mm": 1.7
     },
     {
       "period": "Sunday night",
@@ -217,46 +217,6 @@
     }
   ],
   "hourly": [
-    {
-      "period": "2026-12-19T17:00:00+00:00",
-      "condition": "A mix of sun and cloud",
-      "icon_code": "02",
-      "temperature": -3,
-      "feels_like": -5,
-      "wind_speed": 5,
-      "precip_probability": 10,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-19T18:00:00+00:00",
-      "condition": "A mix of sun and cloud",
-      "icon_code": "02",
-      "temperature": -3,
-      "feels_like": -5,
-      "wind_speed": 5,
-      "precip_probability": 10,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-19T19:00:00+00:00",
-      "condition": "A mix of sun and cloud",
-      "icon_code": "02",
-      "temperature": -3,
-      "feels_like": -5,
-      "wind_speed": 5,
-      "precip_probability": 10,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-19T20:00:00+00:00",
-      "condition": "A mix of sun and cloud",
-      "icon_code": "02",
-      "temperature": -3,
-      "feels_like": -5,
-      "wind_speed": 5,
-      "precip_probability": 10,
-      "precip_mm": 0.0
-    },
     {
       "period": "2026-12-19T21:00:00+00:00",
       "condition": "Partly cloudy",
@@ -456,6 +416,46 @@
       "wind_speed": 15,
       "precip_probability": 20,
       "precip_mm": 0.2
+    },
+    {
+      "period": "2026-12-20T17:00:00+00:00",
+      "condition": "Cloudy",
+      "icon_code": "10",
+      "temperature": 2,
+      "feels_like": -3,
+      "wind_speed": 20,
+      "precip_probability": 20,
+      "precip_mm": 0.1
+    },
+    {
+      "period": "2026-12-20T18:00:00+00:00",
+      "condition": "Cloudy",
+      "icon_code": "10",
+      "temperature": 3,
+      "feels_like": -1,
+      "wind_speed": 20,
+      "precip_probability": 20,
+      "precip_mm": 0.1
+    },
+    {
+      "period": "2026-12-20T19:00:00+00:00",
+      "condition": "Cloudy",
+      "icon_code": "10",
+      "temperature": 3,
+      "feels_like": -1,
+      "wind_speed": 20,
+      "precip_probability": 20,
+      "precip_mm": 0.3
+    },
+    {
+      "period": "2026-12-20T20:00:00+00:00",
+      "condition": "Cloudy",
+      "icon_code": "10",
+      "temperature": 3,
+      "feels_like": -1,
+      "wind_speed": 20,
+      "precip_probability": 20,
+      "precip_mm": 0.1
     }
   ]
 }
