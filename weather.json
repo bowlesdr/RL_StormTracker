@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-21T12:46:38.197549+00:00",
+  "generated_at": "2026-12-21T21:33:52.281618+00:00",
   "location": "Westport",
   "station": "Kingston Airport",
   "current": {
-    "temperature": 0.7,
-    "condition": "Mainly Clear",
-    "high_temp": 3,
-    "low_temp": -8,
-    "humidity": 92,
-    "wind_speed": 17,
+    "temperature": 1.9,
+    "condition": "Mostly Cloudy",
+    "high_temp": 0,
+    "low_temp": -5,
+    "humidity": 84,
+    "wind_speed": 22,
     "wind_dir": "W",
-    "text_summary": "Today. Increasing cloudiness early this morning. 30 percent chance of rain showers or flurries late this morning and this afternoon. Wind west 20 km/h gusting to 40. High plus 3. UV index 1 or low."
+    "text_summary": "Tonight. Partly cloudy. 30 percent chance of rain showers or flurries early this evening. Wind west 20 km/h gusting to 40 becoming light early this evening. Low minus 5. Wind chill near minus 7."
   },
   "current_details": {
     "temperature": {
       "label": "Temperature",
       "unit": "C",
-      "value": 0.7
+      "value": 1.9
     },
     "dewpoint": {
       "label": "Dew Point",
       "unit": "C",
-      "value": -0.4
+      "value": -0.5
     },
     "wind_chill": {
       "label": "Wind Chill",
@@ -36,7 +36,7 @@
     "pressure": {
       "label": "Pressure",
       "unit": "kPa",
-      "value": 100.5
+      "value": 101.1
     },
     "tendency": {
       "label": "Tendency",
@@ -46,7 +46,7 @@
     "humidity": {
       "label": "Humidity",
       "unit": "%",
-      "value": 92
+      "value": 84
     },
     "visibility": {
       "label": "Visibility",
@@ -56,17 +56,17 @@
     "condition": {
       "label": "Condition",
       "unit": null,
-      "value": "Mainly Clear"
+      "value": "Mostly Cloudy"
     },
     "wind_speed": {
       "label": "Wind Speed",
       "unit": "km/h",
-      "value": 17
+      "value": 22
     },
     "wind_gust": {
       "label": "Wind Gust",
-      "unit": "km/h",
-      "value": 29
+      "unit": null,
+      "value": null
     },
     "wind_dir": {
       "label": "Wind Direction",
@@ -76,17 +76,17 @@
     "wind_bearing": {
       "label": "Wind Bearing",
       "unit": "degrees",
-      "value": 266
+      "value": 272
     },
     "high_temp": {
       "label": "High Temperature",
       "unit": "C",
-      "value": 3
+      "value": 0
     },
     "low_temp": {
       "label": "Low Temperature",
       "unit": "C",
-      "value": -8
+      "value": -5
     },
     "uv_index": {
       "label": "UV Index",
@@ -101,17 +101,17 @@
     "icon_code": {
       "label": "Icon Code",
       "unit": null,
-      "value": "31"
+      "value": "03"
     },
     "normal_high": {
       "label": "Normal High Temperature",
       "unit": "C",
-      "value": -2
+      "value": -3
     },
     "normal_low": {
       "label": "Normal Low Temperature",
       "unit": "C",
-      "value": -10
+      "value": -11
     },
     "sunrise": {
       "label": "Sunrise",
@@ -126,46 +126,38 @@
     "observationTime": {
       "label": "Observation Time",
       "unit": null,
-      "value": "2026-12-21T12:00:00+00:00"
+      "value": "2026-12-21T21:00:00+00:00"
     },
     "text_summary": {
       "label": "Forecast",
       "unit": null,
-      "value": "Today. Increasing cloudiness early this morning. 30 percent chance of rain showers or flurries late this morning and this afternoon. Wind west 20 km/h gusting to 40. High plus 3. UV index 1 or low."
+      "value": "Tonight. Partly cloudy. 30 percent chance of rain showers or flurries early this evening. Wind west 20 km/h gusting to 40 becoming light early this evening. Low minus 5. Wind chill near minus 7."
     }
   },
   "daily": [
     {
-      "period": "Monday",
-      "text_summary": "Increasing cloudiness early this morning. 30 percent chance of rain showers or flurries late this morning and this afternoon. Wind west 20 km/h gusting to 40. High plus 3. UV index 1 or low.",
-      "temperature": 3,
-      "temperature_class": "high",
+      "period": "Monday night",
+      "text_summary": "Partly cloudy. 30 percent chance of rain showers or flurries early this evening. Wind west 20 km/h gusting to 40 becoming light early this evening. Low minus 5. Wind chill near minus 7.",
+      "temperature": -5,
+      "temperature_class": "low",
       "precip_probability": 30,
       "precip_mm": 0
     },
     {
-      "period": "Monday night",
-      "text_summary": "Mainly cloudy. Clearing near midnight. Wind west 20 km/h becoming light early this evening. Low minus 8. Wind chill minus 10 overnight.",
-      "temperature": -8,
-      "temperature_class": "low",
-      "precip_probability": 0,
-      "precip_mm": 0.1
-    },
-    {
       "period": "Tuesday",
-      "text_summary": "Mainly sunny. Wind up to 15 km/h. High minus 1. Wind chill minus 11 in the morning and minus 3 in the afternoon. UV index 1 or low.",
-      "temperature": -1,
+      "text_summary": "Mainly sunny. Increasing cloudiness in the afternoon. Wind up to 15 km/h. High zero. Wind chill minus 7 in the morning. UV index 1 or low.",
+      "temperature": 0,
       "temperature_class": "high",
       "precip_probability": 0,
       "precip_mm": 0
     },
     {
       "period": "Tuesday night",
-      "text_summary": "Cloudy periods. Low minus 1.",
-      "temperature": -1,
+      "text_summary": "Cloudy. Becoming partly cloudy overnight. Wind up to 15 km/h. Low minus 2. Wind chill near minus 6.",
+      "temperature": -2,
       "temperature_class": "low",
       "precip_probability": 0,
-      "precip_mm": 0
+      "precip_mm": 0.1
     },
     {
       "period": "Wednesday",
@@ -173,7 +165,7 @@
       "temperature": 10,
       "temperature_class": "high",
       "precip_probability": 0,
-      "precip_mm": 1.2
+      "precip_mm": 0.1
     },
     {
       "period": "Wednesday night",
@@ -181,132 +173,50 @@
       "temperature": 10,
       "temperature_class": "low",
       "precip_probability": 0,
-      "precip_mm": 20.0
+      "precip_mm": 18.6
     },
     {
       "period": "Thursday",
-      "text_summary": "Periods of rain. High 14.",
+      "text_summary": "Showers. High 14.",
       "temperature": 14,
       "temperature_class": "high",
       "precip_probability": 0,
-      "precip_mm": 2.6
+      "precip_mm": 11.2
     },
     {
       "period": "Thursday night",
-      "text_summary": "Cloudy periods with 30 percent chance of flurries. Low minus 3.",
-      "temperature": -3,
+      "text_summary": "Cloudy with 30 percent chance of flurries. Low minus 2.",
+      "temperature": -2,
       "temperature_class": "low",
       "precip_probability": 30,
-      "precip_mm": null
+      "precip_mm": 2.7
     },
     {
       "period": "Friday",
-      "text_summary": "A mix of sun and cloud with 30 percent chance of flurries. High minus 2.",
-      "temperature": -2,
+      "text_summary": "A mix of sun and cloud with 30 percent chance of flurries. High minus 1.",
+      "temperature": -1,
       "temperature_class": "high",
       "precip_probability": 30,
       "precip_mm": null
     },
     {
       "period": "Friday night",
-      "text_summary": "Cloudy periods. Low minus 4.",
-      "temperature": -4,
+      "text_summary": "Cloudy periods. Low minus 5.",
+      "temperature": -5,
       "temperature_class": "low",
+      "precip_probability": 0,
+      "precip_mm": null
+    },
+    {
+      "period": "Saturday",
+      "text_summary": "Cloudy. High zero.",
+      "temperature": 0,
+      "temperature_class": "high",
       "precip_probability": 0,
       "precip_mm": null
     }
   ],
   "hourly": [
-    {
-      "period": "2026-12-21T13:00:00+00:00",
-      "condition": "A mix of sun and cloud",
-      "icon_code": "02",
-      "temperature": 0,
-      "feels_like": -5,
-      "wind_speed": 20,
-      "precip_probability": 20,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-21T14:00:00+00:00",
-      "condition": "A mix of sun and cloud",
-      "icon_code": "02",
-      "temperature": 1,
-      "feels_like": -4,
-      "wind_speed": 20,
-      "precip_probability": 20,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-21T15:00:00+00:00",
-      "condition": "Chance of rain showers or flurries",
-      "icon_code": "07",
-      "temperature": 1,
-      "feels_like": -4,
-      "wind_speed": 20,
-      "precip_probability": 30,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-21T16:00:00+00:00",
-      "condition": "Chance of rain showers or flurries",
-      "icon_code": "07",
-      "temperature": 2,
-      "feels_like": -3,
-      "wind_speed": 20,
-      "precip_probability": 30,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-21T17:00:00+00:00",
-      "condition": "Chance of rain showers or flurries",
-      "icon_code": "07",
-      "temperature": 2,
-      "feels_like": -3,
-      "wind_speed": 20,
-      "precip_probability": 30,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-21T18:00:00+00:00",
-      "condition": "Chance of rain showers or flurries",
-      "icon_code": "07",
-      "temperature": 3,
-      "feels_like": -1,
-      "wind_speed": 20,
-      "precip_probability": 30,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-21T19:00:00+00:00",
-      "condition": "Chance of rain showers or flurries",
-      "icon_code": "07",
-      "temperature": 3,
-      "feels_like": -1,
-      "wind_speed": 20,
-      "precip_probability": 30,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-21T20:00:00+00:00",
-      "condition": "Chance of rain showers or flurries",
-      "icon_code": "07",
-      "temperature": 2,
-      "feels_like": -3,
-      "wind_speed": 20,
-      "precip_probability": 30,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-21T21:00:00+00:00",
-      "condition": "Chance of rain showers or flurries",
-      "icon_code": "37",
-      "temperature": 2,
-      "feels_like": -3,
-      "wind_speed": 20,
-      "precip_probability": 30,
-      "precip_mm": 0.0
-    },
     {
       "period": "2026-12-21T22:00:00+00:00",
       "condition": "Chance of rain showers or flurries",
@@ -345,12 +255,22 @@
       "feels_like": -5,
       "wind_speed": 10,
       "precip_probability": 10,
-      "precip_mm": 0.1
+      "precip_mm": 0.0
     },
     {
       "period": "2026-12-22T02:00:00+00:00",
-      "condition": "Mainly cloudy",
-      "icon_code": "33",
+      "condition": "Partly cloudy",
+      "icon_code": "32",
+      "temperature": -1,
+      "feels_like": -5,
+      "wind_speed": 10,
+      "precip_probability": 10,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-22T03:00:00+00:00",
+      "condition": "Partly cloudy",
+      "icon_code": "32",
       "temperature": -2,
       "feels_like": -6,
       "wind_speed": 10,
@@ -358,21 +278,11 @@
       "precip_mm": 0.0
     },
     {
-      "period": "2026-12-22T03:00:00+00:00",
-      "condition": "Mainly cloudy",
-      "icon_code": "33",
+      "period": "2026-12-22T04:00:00+00:00",
+      "condition": "Partly cloudy",
+      "icon_code": "32",
       "temperature": -3,
       "feels_like": -7,
-      "wind_speed": 10,
-      "precip_probability": 10,
-      "precip_mm": 0.0
-    },
-    {
-      "period": "2026-12-22T04:00:00+00:00",
-      "condition": "Mainly cloudy",
-      "icon_code": "33",
-      "temperature": -4,
-      "feels_like": -8,
       "wind_speed": 10,
       "precip_probability": 10,
       "precip_mm": 0.0
@@ -381,18 +291,18 @@
       "period": "2026-12-22T05:00:00+00:00",
       "condition": "Partly cloudy",
       "icon_code": "32",
-      "temperature": -4,
-      "feels_like": -8,
+      "temperature": -3,
+      "feels_like": -7,
       "wind_speed": 10,
       "precip_probability": 10,
       "precip_mm": 0.0
     },
     {
       "period": "2026-12-22T06:00:00+00:00",
-      "condition": "A few clouds",
-      "icon_code": "31",
-      "temperature": -5,
-      "feels_like": -7,
+      "condition": "Partly cloudy",
+      "icon_code": "32",
+      "temperature": -4,
+      "feels_like": -6,
       "wind_speed": 5,
       "precip_probability": 10,
       "precip_mm": 0.0
@@ -401,8 +311,8 @@
       "period": "2026-12-22T07:00:00+00:00",
       "condition": "A few clouds",
       "icon_code": "31",
-      "temperature": -5,
-      "feels_like": -7,
+      "temperature": -4,
+      "feels_like": -6,
       "wind_speed": 5,
       "precip_probability": 10,
       "precip_mm": 0.0
@@ -411,8 +321,8 @@
       "period": "2026-12-22T08:00:00+00:00",
       "condition": "A few clouds",
       "icon_code": "31",
-      "temperature": -6,
-      "feels_like": -8,
+      "temperature": -5,
+      "feels_like": -7,
       "wind_speed": 5,
       "precip_probability": 10,
       "precip_mm": 0.0
@@ -421,8 +331,8 @@
       "period": "2026-12-22T09:00:00+00:00",
       "condition": "A few clouds",
       "icon_code": "31",
-      "temperature": -6,
-      "feels_like": -8,
+      "temperature": -5,
+      "feels_like": -7,
       "wind_speed": 5,
       "precip_probability": 10,
       "precip_mm": 0.0
@@ -431,8 +341,8 @@
       "period": "2026-12-22T10:00:00+00:00",
       "condition": "A few clouds",
       "icon_code": "31",
-      "temperature": -7,
-      "feels_like": -10,
+      "temperature": -5,
+      "feels_like": -7,
       "wind_speed": 5,
       "precip_probability": 10,
       "precip_mm": 0.0
@@ -441,8 +351,8 @@
       "period": "2026-12-22T11:00:00+00:00",
       "condition": "A few clouds",
       "icon_code": "31",
-      "temperature": -7,
-      "feels_like": -10,
+      "temperature": -5,
+      "feels_like": -7,
       "wind_speed": 5,
       "precip_probability": 10,
       "precip_mm": 0.0
@@ -451,9 +361,99 @@
       "period": "2026-12-22T12:00:00+00:00",
       "condition": "A few clouds",
       "icon_code": "31",
-      "temperature": -8,
-      "feels_like": -11,
+      "temperature": -5,
+      "feels_like": -7,
       "wind_speed": 5,
+      "precip_probability": 10,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-22T13:00:00+00:00",
+      "condition": "Mainly sunny",
+      "icon_code": "01",
+      "temperature": -5,
+      "feels_like": -7,
+      "wind_speed": 5,
+      "precip_probability": 10,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-22T14:00:00+00:00",
+      "condition": "Mainly sunny",
+      "icon_code": "01",
+      "temperature": -4,
+      "feels_like": -6,
+      "wind_speed": 5,
+      "precip_probability": 10,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-22T15:00:00+00:00",
+      "condition": "Mainly sunny",
+      "icon_code": "01",
+      "temperature": -4,
+      "feels_like": -6,
+      "wind_speed": 5,
+      "precip_probability": 10,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-22T16:00:00+00:00",
+      "condition": "Mainly sunny",
+      "icon_code": "01",
+      "temperature": -3,
+      "feels_like": -5,
+      "wind_speed": 5,
+      "precip_probability": 10,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-22T17:00:00+00:00",
+      "condition": "Sunny",
+      "icon_code": "00",
+      "temperature": -2,
+      "feels_like": -4,
+      "wind_speed": 5,
+      "precip_probability": 10,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-22T18:00:00+00:00",
+      "condition": "Sunny",
+      "icon_code": "00",
+      "temperature": -1,
+      "feels_like": -3,
+      "wind_speed": 5,
+      "precip_probability": 10,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-22T19:00:00+00:00",
+      "condition": "Mainly sunny",
+      "icon_code": "01",
+      "temperature": -1,
+      "feels_like": -3,
+      "wind_speed": 5,
+      "precip_probability": 10,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-22T20:00:00+00:00",
+      "condition": "A mix of sun and cloud",
+      "icon_code": "02",
+      "temperature": 0,
+      "feels_like": -2,
+      "wind_speed": 5,
+      "precip_probability": 10,
+      "precip_mm": 0.0
+    },
+    {
+      "period": "2026-12-22T21:00:00+00:00",
+      "condition": "Mainly cloudy",
+      "icon_code": "33",
+      "temperature": 0,
+      "feels_like": -3,
+      "wind_speed": 10,
       "precip_probability": 10,
       "precip_mm": 0.0
     }
