@@ -21,7 +21,11 @@ jobs:
       - name: Fetch forest fire data
         run: python fetch_forestfires.py
 
+      # Runs even if the fetch step failed: when only one of the two sources
+      # is down, the script still writes the other's update before exiting
+      # non-zero (the job itself is still reported as failed).
       - name: Commit and push if changed
+        if: ${{ !cancelled() }}
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: 'Update forestfires.json'

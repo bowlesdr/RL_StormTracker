@@ -171,6 +171,17 @@
   .weatherNightCol { background: #05070c; }
   #weatherUpdated { margin-top: 8px; font-size: 11px; opacity: 0.5; }
 
+  /* Age of the forest fire data, shown just above the radar bar while that
+     layer is on. pointer-events: none so it can't block taps on the map. */
+  #forestFireStatus {
+    position: fixed; left: 50%; bottom: 76px; transform: translateX(-50%); z-index: 20;
+    width: max-content; max-width: calc(100vw - 24px); pointer-events: none; text-align: center;
+    background: rgba(23, 27, 36, 0.9); border: 1px solid #3a4256; border-radius: 8px;
+    padding: 6px 12px; font-size: 12px; line-height: 1.4;
+  }
+  #forestFireStatus.hidden { display: none; }
+  #forestFireStatus.stale { background: #ffb454; color: #10131a; border-color: #ffb454; font-weight: 700; }
+
   /* Single button that opens the "everything else" settings panel. Kept
      above every other fixed-position element (alert banner, radar refresh
      overlay, etc.) via z-index so it's never covered and stays clickable
@@ -258,6 +269,8 @@
 <div id="alertBanner" class="hidden"></div>
 
 <div id="weatherWidget" class="hidden"></div>
+
+<div id="forestFireStatus" class="hidden"></div>
 
 <div id="radarBar">
   <span id="radarNextUpdateLabel"></span>
@@ -1639,6 +1652,7 @@
   const FOREST_FIRE_STAGE_COLORS = { OC: '#ff4d4d', BH: '#ffb454', UC: '#ffe066', OUT: '#888888' };
   const FOREST_FIRE_STAGE_LABELS = { OC: 'Out of Control', BH: 'Being Held', UC: 'Under Control', OUT: 'Out' };
   const FOREST_FIRE_RESPONSE_LABELS = { FUL: 'Full Response', MOD: 'Modified Response', MON: 'Monitored', MNA: 'Monitored, No Action' };
+  const FOREST_FIRE_STALE_MS = 24 * 60 * 60 * 1000;
   let forestFireMarkers = [];
   let forestFireLayerVisible = false;
   let forestFireRefreshTimerId = null;
@@ -1764,6 +1778,32 @@
     return marker;
   }
 
+  // The two sources update independently (see fetch_forestfires.py), so each
+  // has its own timestamp; generated_at covers files from before those existed.
+  let forestFireUpdatedAt = null; // { fires, perimeters } in ms, NaN if unknown
+
+  function renderForestFireStatus() {
+    const el = document.getElementById('forestFireStatus');
+    if (!forestFireLayerVisible || !forestFireUpdatedAt) {
+      el.className = 'hidden';
+      return;
+    }
+    const { fires, perimeters } = forestFireUpdatedAt;
+    const isStale = ms => !(Date.now() - ms < FOREST_FIRE_STALE_MS); // true for NaN (unknown) too
+    const describe = ms => {
+      if (Number.isNaN(ms)) return 'date unknown';
+      if (!isStale(ms)) return formatWeatherAge(ms);
+      const days = Math.floor((Date.now() - ms) / 86400000);
+      const date = new Date(ms).toLocaleDateString([], { dateStyle: 'medium' });
+      return `${date} (${days} day${days === 1 ? '' : 's'} ago)`;
+    };
+    const lines = [];
+    if (isStale(fires)) lines.push(`\u26A0 Fire list out of date: ${describe(fires)}`);
+    if (isStale(perimeters)) lines.push(`\u26A0 Burned areas out of date: ${describe(perimeters)}`);
+    el.className = lines.length ? 'stale' : '';
+    el.innerHTML = lines.length ? lines.join('<br>') : `Forest fires updated ${describe(Math.min(fires, perimeters))}`;
+  }
+
   async function refreshForestFireDisplay() {
     if (!forestFireLayerVisible) return;
     try {
@@ -1790,7 +1830,12 @@
       }).addTo(map);
 
       forestFireMarkers = (data.fires || []).map(fire => createForestFireMarker(fire).addTo(map));
+      forestFireUpdatedAt = {
+        fires: Date.parse('fires_updated_at' in data ? data.fires_updated_at : data.generated_at),
+        perimeters: Date.parse('perimeters_updated_at' in data ? data.perimeters_updated_at : data.generated_at)
+      };
     } catch (e) { /* leave whatever's currently shown on a transient fetch failure */ }
+    renderForestFireStatus(); // even after a failure, so the age shown keeps counting up
   }
 
   function toggleForestFireLayer(visible) {
@@ -1807,6 +1852,7 @@
         map.removeLayer(forestFirePerimetersLayer);
         forestFirePerimetersLayer = null;
       }
+      renderForestFireStatus(); // hides it
     }
   }
 

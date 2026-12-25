@@ -11,6 +11,7 @@ both layers come from a single, consistently-cached source.
 """
 
 import json
+import sys
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -80,7 +81,7 @@ def fetch_fires():
     — not worth the extra query complexity."""
     data = fetch_json(ACTIVEFIRES_URL, ACTIVEFIRES_PARAMS)
     fires = []
-    for feature in data.get("features", []):
+    for feature in data["features"]:  # missing key = bad response, so fail rather than report "no fires"
         p = feature["properties"]
         lat, lon = p.get("latitude"), p.get("longitude")
         if lat is None or lon is None or not in_scope(lat, lon):
@@ -115,22 +116,53 @@ def fetch_perimeters():
                     "last_detected": f["properties"].get("lastdate"),
                 },
             }
-            for f in data.get("features", [])
+            for f in data["features"]
         ],
     }
 
 
+def load_previous():
+    try:
+        with open(OUTPUT_PATH, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
 def main():
-    output = {
-        "generated_at": datetime.now(timezone.utc).isoformat(),
-        "fires": fetch_fires(),
-        "perimeters": fetch_perimeters(),
-    }
+    """Updates each source independently: if one is down, its previous data
+    and <name>_updated_at timestamp are carried forward (index.html uses the
+    timestamps to flag old data) while the other still refreshes. Exits
+    non-zero if either failed, so an outage stays visible in GitHub Actions."""
+    previous = load_previous()
+    now = datetime.now(timezone.utc).isoformat()
+    output = {"generated_at": now}
+    failed = []
+    for name, fetch, empty in (
+        ("fires", fetch_fires, []),
+        ("perimeters", fetch_perimeters, {"type": "FeatureCollection", "features": []}),
+    ):
+        try:
+            data, updated_at = fetch(), now
+        except Exception as err:
+            print(f"Could not update {name}, keeping previous data: {err!r}")
+            failed.append(name)
+            data = previous.get(name, empty)
+            # Files from before the per-source timestamps only have generated_at.
+            updated_at = previous.get(f"{name}_updated_at", previous.get("generated_at") if name in previous else None)
+        output[f"{name}_updated_at"] = updated_at
+        output[name] = data
+
+    if len(failed) == 2:
+        sys.exit("Both sources failed; forestfires.json left unchanged")
+
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2)
         f.write("\n")
     print(f"Wrote {OUTPUT_PATH}: {len(output['fires'])} fires, "
           f"{len(output['perimeters']['features'])} perimeters")
+    if failed:
+        sys.exit(f"Partial update: {', '.join(failed)} failed")
 
 
 if __name__ == "__main__":
