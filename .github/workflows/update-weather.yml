@@ -2,7 +2,7 @@ name: Update weather forecast
 
 on:
   schedule:
-    - cron: '0 * * * *' # hourly
+    - cron: '17 * * * *' # hourly, off the top of the hour, when GitHub is most likely to delay or skip scheduled runs
   workflow_dispatch: {}
 
 permissions:

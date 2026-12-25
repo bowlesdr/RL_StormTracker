@@ -27,6 +27,14 @@ LON = -76.25362035830996
 OUTPUT_PATH = "weather.json"
 DAILY_FORECAST_COUNT = 10
 
+# EC sometimes publishes its citypage file with an empty currentConditions
+# section (the forecasts in the same file are still fine). Retry a few times
+# in case it's momentary, then fall back to the forecast (see
+# fill_current_from_forecast).
+CONDITIONS_ATTEMPTS = 3
+CONDITIONS_RETRY_SECONDS = 30
+HOURLY_FALLBACK_MAX_AGE = timedelta(hours=2)
+
 # EC's own citypage feed (above) has no precipitation *amount*, only
 # probability — confirmed by inspecting its raw XML directly. This second
 # source is MSC GeoMet's WCS, which exposes the Regional Deterministic
@@ -108,9 +116,61 @@ def value_of(entry):
     return v.isoformat() if isinstance(v, datetime) else v
 
 
+async def fetch_ec_weather():
+    """Fetches EC's feed, retrying while its current temperature is missing.
+    Returns the last successful download even if it's still missing, and only
+    raises if every attempt failed outright (which leaves the previously
+    committed weather.json in place)."""
+    result = None
+    last_error = None
+    for attempt in range(1, CONDITIONS_ATTEMPTS + 1):
+        if attempt > 1:
+            await asyncio.sleep(CONDITIONS_RETRY_SECONDS)
+        try:
+            weather = ECWeather(coordinates=(LAT, LON), language="english")
+            await weather.update()
+        except Exception as err:
+            last_error = err
+            print(f"Attempt {attempt}/{CONDITIONS_ATTEMPTS}: EC fetch failed: {err!r}")
+            continue
+        result = weather
+        if value_of(weather.conditions.get("temperature")) is not None:
+            return weather
+        print(f"Attempt {attempt}/{CONDITIONS_ATTEMPTS}: EC returned no current temperature")
+    if result is None:
+        raise last_error
+    return result
+
+
+def fill_current_from_forecast(current, daily_forecasts, hourly_forecasts, now):
+    """Fills blanks in `current` in place from the forecasts in the same EC
+    download, and returns the names of the fields it filled. High/low use the
+    first high and first low in the daily forecast, which is exactly how
+    env_canada derives them when current conditions are present."""
+    candidates = {}
+    hours = [h for h in hourly_forecasts if h.get("period")]
+    if hours:
+        nearest = min(hours, key=lambda h: abs(h["period"] - now))
+        if abs(nearest["period"] - now) <= HOURLY_FALLBACK_MAX_AGE:
+            for key in ("temperature", "condition", "wind_speed"):
+                candidates[key] = nearest.get(key)
+    for key, temperature_class in (("high_temp", "high"), ("low_temp", "low")):
+        candidates[key] = next(
+            (f.get("temperature") for f in daily_forecasts
+             if f.get("temperature_class") == temperature_class),
+            None,
+        )
+
+    filled = []
+    for key, value in candidates.items():
+        if current.get(key) is None and value is not None:
+            current[key] = value
+            filled.append(key)
+    return filled
+
+
 async def fetch():
-    weather = ECWeather(coordinates=(LAT, LON), language="english")
-    await weather.update()
+    weather = await fetch_ec_weather()
 
     c = weather.conditions
     current = {
@@ -123,6 +183,11 @@ async def fetch():
         "wind_dir": value_of(c.get("wind_dir")),
         "text_summary": value_of(c.get("text_summary")),
     }
+    forecast_filled = fill_current_from_forecast(
+        current, weather.daily_forecasts, weather.hourly_forecasts, datetime.now(timezone.utc),
+    )
+    if forecast_filled:
+        print(f"Filled from forecast: {', '.join(forecast_filled)}")
 
     # Every field EC's citypage feed publishes for current conditions, not
     # just the handful pulled out above for the compact header — each entry
@@ -175,6 +240,8 @@ async def fetch():
         "location": weather.metadata.location,
         "station": weather.metadata.station,
         "current": current,
+        # Names of any "current" fields that are forecast values, not observations.
+        "current_from_forecast": forecast_filled,
         "current_details": current_details,
         "daily": daily,
         "hourly": hourly,
